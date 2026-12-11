@@ -16,17 +16,29 @@ I build software that is secure and usable by everyone, and I use AI tools with 
 - Led WCAG 2.2 AA work across web, mobile and desktop: Lighthouse 100, 0 axe violations
 - Raised test coverage from 73.5% to 83.2% and enforced it with a CI quality gate
 
+### Projects (each with passing CI and a demo recording)
+| Project | What it shows |
+|---|---|
+| [rest-api-auth](https://github.com/quintoncolemantech-dev/rest-api-auth) | FastAPI + JWT with patient/staff/admin roles; 13 tests, incl. one that fails the build if any endpoint is left unprotected |
+| [secure-ci-pipeline](https://github.com/quintoncolemantech-dev/secure-ci-pipeline) | Least-privilege GitHub Actions pipeline with pytest, Bandit and pip-audit that blocks insecure code |
+| [accessibility-test-tool](https://github.com/quintoncolemantech-dev/accessibility-test-tool) | WCAG 2.2 AA checks at desktop, 200% zoom and 320 px reflow: 13 serious findings before, 0 after |
+| [secure-code-review-demo](https://github.com/quintoncolemantech-dev/secure-code-review-demo) | Finding and fixing broken access control (OWASP A01), proven with tests |
+| [cvss-vulnerability-scoring](https://github.com/quintoncolemantech-dev/cvss-vulnerability-scoring) | CVSS 3.1 calculator matching official NVD scores (15 tests) |
+
+Portfolio with recordings: **[quintoncolemantech-dev.github.io](https://quintoncolemantech-dev.github.io)**
+
 ### Class projects (UMGC)
 My graduate team work is on my school GitHub account, [@colemaninternational80-cmyk](https://github.com/colemaninternational80-cmyk):
 - **CareConnect capstone** (SWEN 670): Medicare Blue Button / HL7 FHIR caregiver app, team repo [umgc/2026_fall_careconnect](https://github.com/umgc/2026_fall_careconnect)
 - **CareConnect ADHD** (SWEN 661): accessible medication and appointment app on web, mobile and desktop, team repo [shaynemcp/careconnect-adhd](https://github.com/shaynemcp/careconnect-adhd)
 
 ### Tech
-`Python` `TypeScript` `React` `Java / Spring Boot` `Flutter` `PostgreSQL` `Playwright` `axe-core` `Jest` `JUnit` `GitHub Actions` `Docker` `Kali Linux`
+`Python` `FastAPI` `TypeScript` `React` `Java / Spring Boot` `Flutter` `PostgreSQL` `Playwright` `axe-core` `Jest` `JUnit` `GitHub Actions` `Bandit` `pip-audit` `Docker` `Kali Linux`
 
 ### Currently learning
 Google Cybersecurity Certificate · CompTIA Security+ · Nmap · Wireshark · Burp Suite · Splunk
 
 ### Connect
+- Portfolio: [quintoncolemantech-dev.github.io](https://quintoncolemantech-dev.github.io)
 - LinkedIn: [linkedin.com/in/quinton-coleman-swe](https://www.linkedin.com/in/quinton-coleman-swe)
 - Email: quinton.coleman.tech@gmail.com
