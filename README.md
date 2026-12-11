@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Quinton Coleman 👋
 
-<!--
-**quintoncolemantech-dev/quintoncolemantech-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software engineer · Accessibility (Section 508 / WCAG) & security · U.S. Navy veteran**
+M.S. Software Engineering, University of Maryland Global Campus (2026)
 
-Here are some ideas to get you started:
+I build software that is secure and usable by everyone, and I use AI tools with a human check on every result.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- **Accessibility testing:** automated WCAG 2.2 AA checks with Playwright + axe-core, VPATs, screen-reader testing (NVDA, VoiceOver)
+- **Application security:** access-control testing, CVSS 3.1 vulnerability scoring, secure CI/CD
+- **AI-assisted engineering:** Claude, ChatGPT, GitHub Copilot and Gemini, always verified by hand
+
+### Highlights
+- Built a one-command accessibility test tool that checks 13 screens at 3 zoom levels and found 4 defects manual testing missed
+- Found and fixed a **Critical** access-control defect in a healthcare caregiver app (OAuth 2.0 / HL7 FHIR)
+- Led WCAG 2.2 AA work across web, mobile and desktop: Lighthouse 100, 0 axe violations
+- Raised test coverage from 73.5% to 83.2% and enforced it with a CI quality gate
+
+### Class projects (UMGC)
+My graduate team work is on my school GitHub account, [@colemaninternational80-cmyk](https://github.com/colemaninternational80-cmyk):
+- **CareConnect capstone** (SWEN 670): Medicare Blue Button / HL7 FHIR caregiver app, team repo [umgc/2026_fall_careconnect](https://github.com/umgc/2026_fall_careconnect)
+- **CareConnect ADHD** (SWEN 661): accessible medication and appointment app on web, mobile and desktop, team repo [shaynemcp/careconnect-adhd](https://github.com/shaynemcp/careconnect-adhd)
+
+### Tech
+`Python` `TypeScript` `React` `Java / Spring Boot` `Flutter` `PostgreSQL` `Playwright` `axe-core` `Jest` `JUnit` `GitHub Actions` `Docker` `Kali Linux`
+
+### Currently learning
+Google Cybersecurity Certificate · CompTIA Security+ · Nmap · Wireshark · Burp Suite · Splunk
+
+### Connect
+- LinkedIn: [linkedin.com/in/quinton-coleman-swe](https://www.linkedin.com/in/quinton-coleman-swe)
+- Email: quinton.coleman.tech@gmail.com
